@@ -62,7 +62,7 @@ jobs:
 
       - run: opam pin -n .
 
-      - run: opam install . --deps-only
+      - run: opam install . --deps-only --with-test
       - run: opam install containers re yojson
 
       - run: opam exec -- dune build
@@ -90,7 +90,7 @@ jobs:
           ocaml-compiler: 5
 
       - run: opam pin -n -k path .
-      - run: opam install raylib --deps-only
+      - run: opam install raylib --deps-only --with-test
       # ocaml-emcc depends on ocamlfind, implicitly
       - run: opam install ocaml-emcc ocamlfind
       - run: opam exec -- ocaml-emcc build examples/core/core_basic_window.html -- -sUSE_GLFW=3

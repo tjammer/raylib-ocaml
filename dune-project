@@ -25,6 +25,7 @@
   (ocaml
    (>= 4.08.0))
   dune-configurator
+  (alcotest :with-test)
   (ctypes
    (>= 0.23.0))
   (integers
