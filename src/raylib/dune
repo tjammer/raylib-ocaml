@@ -51,7 +51,7 @@
  (name raylib_audio)
  (public_name raylib.audio)
  (modules Raylib_audio)
- (libraries raylib_core raylib_c_audio))
+ (libraries raylib_core raylib_c_audio threads))
 
 (library
  (name raylib_rlgl)

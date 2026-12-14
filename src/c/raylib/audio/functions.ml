@@ -74,7 +74,7 @@ module Functions (F : Ctypes.FOREIGN) = struct
 
   let load_music_stream_from_memory =
     foreign "LoadMusicStreamFromMemory"
-      (string @-> string @-> int @-> returning Music.t)
+      (string @-> ptr (const uchar) @-> int @-> returning Music.t)
 
   let is_music_valid = foreign "IsMusicValid" (Music.t @-> returning bool)
 

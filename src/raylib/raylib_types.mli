@@ -1261,6 +1261,9 @@ module Music : sig
   val ctx_type : t -> int
   (** Type of music context (audio filetype) *)
 
+  val ctx_data : t -> unit ptr
+  (** Audio context data, depends on type *)
+
   val set_stream : t -> AudioStream.t -> unit
   val set_looping : t -> bool -> unit
   val set_ctx_type : t -> int -> unit

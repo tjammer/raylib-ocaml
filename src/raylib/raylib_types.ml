@@ -986,6 +986,7 @@ module Music = struct
   let stream music = getf music Music.stream
   let looping music = getf music Music.looping
   let ctx_type music = getf music Music.ctx_type
+  let ctx_data music = getf music Music.ctx_data
   let set_stream music stream = setf music Music.stream stream
   let set_looping music looping = setf music Music.looping looping
   let set_ctx_type music ctx_type = setf music Music.ctx_type ctx_type
