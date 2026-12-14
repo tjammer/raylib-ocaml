@@ -254,4 +254,5 @@
      ; Dune's bytecode link checks expect a host DLL for foreign_archives.
      ; The wasm program links the static lib, the shared one just needs
      ; to exist.
-     (system "%{env:HOST_CC=cc} -shared -x c %{null} -o dllraylib.so"))))))
+     (system
+      "OCAML_EMCC_HOST_TOOLS=1 %{env:HOST_CC=cc} -shared -x c %{null} -o dllraylib.so"))))))
